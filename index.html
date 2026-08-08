@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gongoni Market | Homeware & Everyday Goods</title>
+    <meta name="description" content="Browse Gongoni Market products, prices, and everyday homeware goods.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Gongoni Market home">
+        <span class="brand-mark">G</span>
+        <span>
+          <strong>Gongoni Market</strong>
+          <small>Homeware, fashion & daily goods</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#inquiry">Inquiry</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Fresh stock from Gongoni Market</p>
+          <h1 id="hero-title">Browse practical everyday goods with clear prices.</h1>
+          <p>
+            Shop flasks, travel pots, baby items, curtains, kitchen sets, TV mounts,
+            and home essentials in one simple catalog.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalog">View products</a>
+            <a class="button secondary" href="#inquiry">Prepare inquiry</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="Featured Gongoni Market products">
+          <img src="assets/images/gongoni-14.webp" alt="Kitchen serving pots from Gongoni Market">
+          <img src="assets/images/gongoni-11.webp" alt="Children gift packs from Gongoni Market">
+          <img src="assets/images/gongoni-13.webp" alt="Glassware set from Gongoni Market">
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Catalog controls">
+        <label class="search">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Search flasks, pots, curtains..." autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="flasks">Flasks</button>
+          <button class="filter" type="button" data-filter="home">Home</button>
+          <button class="filter" type="button" data-filter="baby">Baby</button>
+          <button class="filter" type="button" data-filter="electronics">Electronics</button>
+        </div>
+      </section>
+
+      <section id="catalog" class="section" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <p class="eyebrow">Catalog</p>
+          <h2 id="catalog-title">Products & prices</h2>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-title">Available stock photos</h2>
+        </div>
+        <div class="gallery">
+          <figure><img src="assets/images/gongoni-01.webp" alt="Electric hair clipper"><figcaption>Electric clipper</figcaption></figure>
+          <figure><img src="assets/images/gongoni-05.webp" alt="Blue baby bed"><figcaption>Baby bed</figcaption></figure>
+          <figure><img src="assets/images/gongoni-06.webp" alt="Packaged bedding set"><figcaption>Bedding set</figcaption></figure>
+          <figure><img src="assets/images/gongoni-09.webp" alt="White children's hoodie"><figcaption>Kids hoodie</figcaption></figure>
+          <figure><img src="assets/images/gongoni-10.webp" alt="Curtain sets"><figcaption>Curtain sets</figcaption></figure>
+          <figure><img src="assets/images/gongoni-12.webp" alt="Blue mosquito net"><figcaption>Baby net</figcaption></figure>
+          <figure><img src="assets/images/gongoni-15.webp" alt="Baby wipes pack"><figcaption>Baby wipes</figcaption></figure>
+          <figure><img src="assets/images/gongoni-16.webp" alt="TV wall mount box"><figcaption>TV wall mount</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="inquiry" class="section inquiry" aria-labelledby="inquiry-title">
+        <div>
+          <p class="eyebrow">Inquiry</p>
+          <h2 id="inquiry-title">Build a quick request list</h2>
+          <p>
+            Add items from the catalog, then send or copy your list. The website keeps this
+            as a front-end inquiry list so it works even without a database.
+          </p>
+        </div>
+        <aside class="inquiry-panel" aria-label="Selected inquiry items">
+          <div class="panel-header">
+            <h3>Selected items</h3>
+            <button id="clearInquiry" class="icon-button" type="button" title="Clear inquiry list" aria-label="Clear inquiry list">×</button>
+          </div>
+          <ul id="inquiryList" class="inquiry-list"></ul>
+          <textarea id="inquiryText" rows="6" readonly aria-label="Inquiry message"></textarea>
+          <div class="panel-actions">
+            <button id="copyInquiry" class="button primary" type="button">Copy list</button>
+            <a id="emailInquiry" class="button secondary" href="mailto:?subject=Gongoni%20Market%20Inquiry">Email</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Gongoni Market</p>
+      <p>Prices are shown as provided and can be updated anytime.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
